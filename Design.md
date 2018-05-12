@@ -13,3 +13,14 @@ Schematic for the main pedal portion of the project:
 
 ---
 ### Software
+
+```
+void output(int channel, short value) {
+  if(channel == left) {
+    analogWrite(3,value >> 2);
+    analogWrite(11, (value & B11) << 6);
+  } else if(channel == right) {
+    analogWrite(5 , value >> 2);
+    analogWrite(6 , (value & B11) << 6);
+  }
+```
