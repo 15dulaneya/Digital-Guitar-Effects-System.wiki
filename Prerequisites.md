@@ -26,7 +26,7 @@ Links are to where you can buy each item.
 <img src="https://github.com/15dulaneya/Digital-Guitar-Effects-System/blob/master/Media/Battery Snap.jpg" width="300" height="200"/>
 
 ### 9. [9V Battery](https://www.amazon.com/Energizer-Ultimate-Batteries-Lithium-Battery-L522BP-2/dp/B01684J7P0/ref=sr_1_1_sspa?s=automotive&ie=UTF8&qid=1526091172&sr=1-1-spons&keywords=9v+battery&psc=1)
-<img src="https://github.com/15dulaneya/Digital-Guitar-Effects-System/blob/master/Media/Battery.jpeg" width="300" height="400"/>
+<img src="https://github.com/15dulaneya/Digital-Guitar-Effects-System/blob/master/Media/Battery.jpeg" width="300" height="300"/>
 
 ### 10. [DPDT Stomp Switches](https://www.amazon.com/gp/product/B074ZZFGR5/ref=oh_aui_detailpage_o05_s02?ie=UTF8&psc=1) (X4)
 <img src="https://github.com/15dulaneya/Digital-Guitar-Effects-System/blob/master/Media/Stomp Switch.jpg" width="300" height="250"/>
