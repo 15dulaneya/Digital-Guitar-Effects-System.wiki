@@ -24,3 +24,36 @@ void output(int channel, short value) {
     analogWrite(6 , (value & B11) << 6);
   }
 ```
+
+```
+// Distortion
+      if (digitalRead(Effect1Pin)==1) {
+        value50 = 1 + ((float) fx / (float) 1000);    
+        byte input = analogRead(left);
+        input = (input * value50); 
+        output(left, input); 
+      }
+      
+    // Tremolo
+      if (digitalRead(Effect2Pin)==1) {
+        value10000 = fx * 10;  
+        if(delayed > value10000) { 
+          for(int i = 0; i < 2000; i ++) { // set up a loop    
+            array[i] = array[i] + array[i - 1]; //removes noise and delay
+            output(left, array[i]);
+            array[i] = analogRead(left);
+          }
+          delayed = 0;
+        }
+        delayed++;
+      }
+
+    // Distortion Delay
+      if (digitalRead(Effect3Pin)==1) {
+         for(int i = 0; i < 2000; i ++) { // set up a loop    
+        //array[i] = array[i] + array[i - 1]; //removes noise and some delay
+          output(left, array[i]);
+          array[i] = analogRead(left);
+        }
+      }
+```
