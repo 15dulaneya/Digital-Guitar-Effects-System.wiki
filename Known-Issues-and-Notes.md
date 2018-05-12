@@ -1,1 +1,2 @@
-add
+* A known issue that I am having is that even when the pedal is being bypassed the LCD display is still on and will display an effect whenever a button is pressed. That effect will not be engaged or applied to the signal however until the bypass switch is hit to engage the functionality of the pedal.
+* Secondly, I tried to implement a small distorted delay effect, that due to the limited memory is not very good and sometimes does not work too well at all.
