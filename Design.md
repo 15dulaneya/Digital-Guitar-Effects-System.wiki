@@ -3,7 +3,13 @@
 Schematic for the main pedal portion of the project:
 <img align="right" src="https://github.com/15dulaneya/Digital-Guitar-Effects-System/blob/master/Media/schematic2.jpg" width="500" height="320" />  
 
-1. There is a 1/4" instrument cable that runs from the output jack of my guitar to the 1/4" input jack of my circuit. This jack is wired to ground and one of the center pins on the DPDT push button. The signal is then sent to the first of two operational amplifiers in the TL082. The chip amplifies and inverts the signal from the guitar, and then the resulting signal is sent to the volume potentiometer and to the Arduino Uno via PWM.
+1. There is a 1/4" instrument cable that runs from the output jack of my guitar to the 1/4" input jack of my circuit. This jack is wired to ground and one of the center pins on the DPDT stomp switch. The signal is then sent to the first of two operational amplifiers in the TL082. The chip amplifies and inverts the signal from the guitar, and then the resulting signal is sent to the volume potentiometer and to the Arduino Uno via PWM.
+
+2. The incoming data is sampled and manipulated by the code in order to implement a chosen effect onto the signal. The resulting wave is then sent out of the Arduino to another potentiometer which controls the mix of the wet sound with the dry sound or original signal, which occurs in the second operation amplifier package in the chip. There is a third potentiometer that controls how much of the effect is added to the original signal. Once the signal is re-inverted it is finally sent out of the 1/4" output jack which is then wired to the guitar amplifier which outputs the final sound.
+
+<img align="right" src="https://github.com/15dulaneya/Digital-Guitar-Effects-System/blob/master/Media/LCD_Base_bb_Schem.png" width="400" height="500" /> 
+
+3. Three additional DPDT stomp switches are used to trigger different effects by changing the software to perform the required effect, which will be explained further in the next section. The current effect being used is also displayed on the LCD display.
 
 ---
 ### Software
