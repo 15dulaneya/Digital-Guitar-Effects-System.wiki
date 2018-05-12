@@ -14,7 +14,7 @@ Links are to where you can buy each item.
 <img src="https://github.com/15dulaneya/Digital-Guitar-Effects-System/blob/master/Media/jacks.jpg" width="300" height="200"/>
 
 ### 5. [Ceramic Capacitors](https://www.amazon.com/Hilitchi-Monolithic-Multilayer-Capacitors-Assortment/dp/B071P44QBH/ref=sr_1_2_sspa?s=electronics&ie=UTF8&qid=1526090644&sr=1-2-spons&keywords=capacitors&psc=1)
-<img src="https://github.com/15dulaneya/Digital-Guitar-Effects-System/blob/master/Media/Ceramic Capacitors.jpg" width="300" height="200"/>
+<img src="https://github.com/15dulaneya/Digital-Guitar-Effects-System/blob/master/Media/Ceramic_Capacitor.jpg" width="300" height="200"/>
 
 ### 6. [Electrolytic Capacitors](https://www.amazon.com/Foxnovo-125pcs-Electrolytic-Capacitors-Assortment/dp/B00UJDJEAU/ref=sr_1_3?s=electronics&ie=UTF8&qid=1526090644&sr=1-3&keywords=capacitors)
 <img src="https://github.com/15dulaneya/Digital-Guitar-Effects-System/blob/master/Media/Electrolytic Capacitors.jpg" width="300" height="200"/>
@@ -26,7 +26,7 @@ Links are to where you can buy each item.
 <img src="https://github.com/15dulaneya/Digital-Guitar-Effects-System/blob/master/Media/Battery Snap.jpg" width="300" height="200"/>
 
 ### 9. [9V Battery](https://www.amazon.com/Energizer-Ultimate-Batteries-Lithium-Battery-L522BP-2/dp/B01684J7P0/ref=sr_1_1_sspa?s=automotive&ie=UTF8&qid=1526091172&sr=1-1-spons&keywords=9v+battery&psc=1)
-<img src="https://github.com/15dulaneya/Digital-Guitar-Effects-System/blob/master/Media/Battery.jpg" width="300" height="200"/>
+<img src="https://github.com/15dulaneya/Digital-Guitar-Effects-System/blob/master/Media/Battery.jpeg" width="300" height="200"/>
 
 ### 10. [DPDT Stomp Switches](https://www.amazon.com/gp/product/B074ZZFGR5/ref=oh_aui_detailpage_o05_s02?ie=UTF8&psc=1) (X4)
 <img src="https://github.com/15dulaneya/Digital-Guitar-Effects-System/blob/master/Media/Stomp Switch.jpg" width="300" height="200"/>
