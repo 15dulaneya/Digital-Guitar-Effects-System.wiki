@@ -14,6 +14,8 @@ Schematic for the main pedal portion of the project:
 ---
 ### Software
 
+1. First thing that I had to do was implementing the following output method within the DSP class I was given in order to work with my system. 
+
 ```
 void output(int channel, short value) {
   if(channel == left) {
@@ -24,6 +26,8 @@ void output(int channel, short value) {
     analogWrite(6 , (value & B11) << 6);
   }
 ```
+
+2. The next main coding task was coding the individual effects upon a certain stomp switch being activated. The following code shows how I was able to obtain the various effects.
 
 ```
 // Distortion
