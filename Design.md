@@ -7,7 +7,7 @@ Schematic for the main pedal portion of the project:
 
 2. The incoming data is sampled and manipulated by the code in order to implement a chosen effect onto the signal. The resulting wave is then sent out of the Arduino to another potentiometer which controls the mix of the wet sound with the dry sound or original signal, which occurs in the second operation amplifier package in the chip. There is a third potentiometer that controls how much of the effect is added to the original signal. Once the signal is re-inverted it is finally sent out of the 1/4" output jack which is then wired to the guitar amplifier which outputs the final sound.
 
-<img align="right" src="https://github.com/15dulaneya/Digital-Guitar-Effects-System/blob/master/Media/LCD_Base_bb_Schem.png" width="400" height="500" /> 
+<img align="right" src="https://github.com/15dulaneya/Digital-Guitar-Effects-System/blob/master/Media/LCD_Base_bb_Schem.png" width="400" height="450" /> 
 
 3. Three additional DPDT stomp switches are used to trigger different effects by changing the software to perform the required effect, which will be explained further in the next section. The current effect being used is also displayed on the LCD display.
 
